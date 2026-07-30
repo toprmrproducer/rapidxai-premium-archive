@@ -1,0 +1,12 @@
+node_modules/
+node_modules.nosync/
+.next/
+.next.nosync/
+.env
+.env.*
+!.env.example
+dist/
+build/
+out/
+.DS_Store
+*.log

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "rapidxai-premium",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8943", "--directory", "/Users/shreyasraj/iCloud/website/rapidxai-premium"],
+      "port": 8943
+    }
+  ]
+}

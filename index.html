@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RapidXAI — AI Automation That Actually Pays For Itself</title>
+  <meta name="description" content="98% of AI automation implementations never show ROI. 100% of RapidXAI clients see a minimum 5× return. AI voice agents, WhatsApp automation and revenue systems, deployed not demoed." />
+  <meta property="og:title" content="RapidXAI — AI Automation That Actually Pays For Itself" />
+  <meta property="og:description" content="100% of our clients see a minimum 5× ROI. Premium AI automation, built and deployed by operators." />
+  <meta property="og:image" content="assets/rapidxai-logo.png" />
+  <link rel="icon" type="image/png" href="assets/rapidxai-logo-transparent.png" />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://i.ytimg.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ ANNOUNCEMENT BAR ============ -->
+  <div class="announce" id="announce" role="status">
+    <span class="announce__tag" id="announceTag">GUARANTEE</span>
+    <span class="announce__msg" id="announceMsg">100% of clients see a minimum 5× ROI — modeled in writing before we build.</span>
+    <span class="announce__arrow">→</span>
+  </div>
+
+  <!-- ============ NAV (floating pill + mega menu) ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__pill" id="navPill">
+      <a class="nav__brand" href="#top" aria-label="RapidXAI home">
+        <img src="assets/rapidxai-logo-transparent.png" alt="RapidXAI" class="nav__logo" />
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <div class="nav__item nav__item--has-menu" id="vertItem">
+          <button class="nav__trigger" id="vertTrigger" aria-expanded="false" aria-controls="megaMenu">Verticals <span class="nav__caret">▾</span></button>
+        </div>
+        <a href="#agents">Use Cases</a>
+        <a href="#roi">The 98%</a>
+        <a href="#testimonials">Results</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#learn">Learn</a>
+        <a href="#founder">Founder</a>
+      </nav>
+      <div class="nav__cta-wrap">
+        <a class="btn btn--solid btn--sm magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Book a Call <span class="btn__arrow">→</span></a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+      <!-- mega menu -->
+      <div class="mega" id="megaMenu" aria-hidden="true">
+        <div class="mega__grid">
+          <a class="mega__card" data-tilt href="#v-realestate">
+            <span class="mega__index">V.01</span>
+            <span class="mega__title">AI Real Estate</span>
+            <span class="mega__desc">Voice agents that qualify buyers, chase cold leads and book site visits 24/7.</span>
+            <span class="mega__go">Explore →</span>
+          </a>
+          <a class="mega__card" data-tilt href="#v-whatsapp">
+            <span class="mega__index">V.02</span>
+            <span class="mega__title">WhatsApp Automation</span>
+            <span class="mega__desc">Capture → nurture → book → collect, entirely inside WhatsApp.</span>
+            <span class="mega__go">Explore →</span>
+          </a>
+          <a class="mega__card" data-tilt href="#v-voice">
+            <span class="mega__index">V.03</span>
+            <span class="mega__title">AI Voice Agents</span>
+            <span class="mega__desc">Inbound + outbound calling in English, Hindi and regional languages.</span>
+            <span class="mega__go">Explore →</span>
+          </a>
+          <a class="mega__card" data-tilt href="#v-revenue">
+            <span class="mega__index">V.04</span>
+            <span class="mega__title">Revenue Automation</span>
+            <span class="mega__desc">Lead capture to invoicing — the manual ops layer, running itself.</span>
+            <span class="mega__go">Explore →</span>
+          </a>
+        </div>
+        <div class="mega__foot">
+          <span>Not sure which fits? We tell you on the call — honestly.</span>
+          <a href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Book the ROI Consult →</a>
+        </div>
+      </div>
+    </div>
+    <!-- mobile overlay -->
+    <div class="mnav" id="mnav" aria-hidden="true">
+      <p class="mnav__label">VERTICALS</p>
+      <a href="#v-realestate">AI Real Estate</a>
+      <a href="#v-whatsapp">WhatsApp Automation</a>
+      <a href="#v-voice">AI Voice Agents</a>
+      <a href="#v-revenue">Revenue Automation</a>
+      <p class="mnav__label">COMPANY</p>
+      <a href="#agents">Use Cases</a>
+      <a href="#roi">The 98%</a>
+      <a href="#testimonials">Results</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#learn">Learn</a>
+      <a href="#process">Process</a>
+      <a href="#founder">Founder</a>
+      <a class="btn btn--solid" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Book a Call →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ 1. HERO — clear messaging ============ -->
+    <section class="hero">
+      <canvas id="gl" class="hero__gl" aria-hidden="true"></canvas>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__chip reveal">AI AUTOMATION — DEPLOYED, NOT DEMOED</p>
+        <h1 class="hero__title">
+          <span class="hero__line reveal d1">AI that pays</span>
+          <span class="hero__line reveal d2">for itself.</span>
+          <span class="hero__line hero__line--dim reveal d3">Or it isn't finished.</span>
+        </h1>
+        <div class="hero__hook reveal d4">
+          <p class="hero__stat-bad"><span class="hero__pct">98%</span> of AI automation implementations do not show ROI.</p>
+          <p class="hero__stat-good"><span class="tick">▸</span> For us, <b>100% of our clients</b> see a minimum <b class="hl">5× ROI</b> when they onboard or consult with us.</p>
+        </div>
+        <div class="hero__ctas reveal d5">
+          <a class="btn btn--solid magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Book the ROI Consult <span class="btn__arrow">→</span></a>
+          <a class="btn btn--ghost magnetic" href="#testimonials">Hear it from clients</a>
+        </div>
+        <div class="hvideo reveal d5" id="heroVideo">
+          <div class="hvideo__frame" id="heroVideoFrame">
+            <div class="hvideo__placeholder">
+              <span class="hvideo__label">WHY RAPIDXAI</span>
+              <p class="hvideo__line">The 90-second case for working with us.</p>
+              <span class="hvideo__soon"><span class="dotlive"></span> Dropping soon</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__meta reveal d6">
+          <div class="hero__meta-item"><span class="hero__meta-num" data-count="120000">0</span><span class="hero__meta-label">AI calls handled / mo</span></div>
+          <div class="hero__meta-item"><span class="hero__meta-num" data-count="100" data-suffix="k+">0</span><span class="hero__meta-label">audience reached</span></div>
+          <div class="hero__meta-item"><span class="hero__meta-num" data-count="5" data-suffix="×">0</span><span class="hero__meta-label">minimum client ROI</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK MARQUEE ============ -->
+    <section class="marquee" aria-label="Technology stack">
+      <div class="marquee__track">
+        <div class="marquee__set">
+          <span>GEMINI LIVE</span><i>✦</i><span>LIVEKIT</span><i>✦</i><span>SARVAM AI</span><i>✦</i><span>CLAUDE</span><i>✦</i><span>n8n</span><i>✦</i><span>SUPABASE</span><i>✦</i><span>CLOUDFLARE</span><i>✦</i><span>POSTGRES</span><i>✦</i><span>TWILIO</span><i>✦</i><span>WHATSAPP API</span><i>✦</i>
+        </div>
+        <div class="marquee__set" aria-hidden="true">
+          <span>GEMINI LIVE</span><i>✦</i><span>LIVEKIT</span><i>✦</i><span>SARVAM AI</span><i>✦</i><span>CLAUDE</span><i>✦</i><span>n8n</span><i>✦</i><span>SUPABASE</span><i>✦</i><span>CLOUDFLARE</span><i>✦</i><span>POSTGRES</span><i>✦</i><span>TWILIO</span><i>✦</i><span>WHATSAPP API</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. BENEFITS — the promise & how we help ============ -->
+    <section class="roi section" id="roi">
+      <div class="container">
+        <p class="sys-label reveal">THE UNCOMFORTABLE NUMBER</p>
+        <h2 class="roi__head reveal">The industry has an ROI problem.<br /><em>We don't.</em></h2>
+        <div class="ledger reveal d2" data-tilt>
+          <div class="ledger__col ledger__col--them">
+            <p class="ledger__tag">THE INDUSTRY</p>
+            <p class="ledger__big">98<span>%</span></p>
+            <p class="ledger__line">of AI automation implementations never show ROI.*</p>
+            <ul class="ledger__list">
+              <li>Pilots that never leave the sandbox</li>
+              <li>Demos sold, systems never deployed</li>
+              <li>No ROI model, no measurement, no accountability</li>
+            </ul>
+          </div>
+          <div class="ledger__divider" aria-hidden="true"><span>VS</span></div>
+          <div class="ledger__col ledger__col--us">
+            <p class="ledger__tag ledger__tag--us">RAPIDXAI</p>
+            <p class="ledger__big ledger__big--us">5<span>×</span></p>
+            <p class="ledger__line"><b>100% of our clients</b> see a minimum 5× ROI when they onboard or consult with us.</p>
+            <ul class="ledger__list ledger__list--us">
+              <li>ROI model agreed in writing, before we build</li>
+              <li>Deployed into your live pipeline in 14 days</li>
+              <li>Measured in revenue and hours, reported weekly</li>
+              <li>Math doesn't clear 5×? We decline the project.</li>
+            </ul>
+            <a class="btn btn--solid magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Run your numbers <span class="btn__arrow">→</span></a>
+          </div>
+        </div>
+        <p class="roi__foot reveal d3">*MIT's 2025 State of AI in Business report: ~95% of enterprise GenAI pilots produce zero measurable P&amp;L impact. The industry rounds up its excuses. We round up the bar.</p>
+      </div>
+    </section>
+
+    <!-- ============ 3. VIDEO TESTIMONIALS ============ -->
+    <section class="vids section" id="testimonials">
+      <div class="container">
+        <p class="sys-label reveal">ON THE RECORD</p>
+        <h2 class="section__title reveal">Don't take our word for it.<br /><em>Take theirs.</em></h2>
+        <div class="vids__row vids__row--shorts">
+          <figure class="vid vid--tall reveal" data-video="Oe2s8j6JomQ" data-thumb="oardefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play testimonial video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">AI DEPLOYMENT</span> Client testimonial, on camera</figcaption>
+          </figure>
+          <figure class="vid vid--tall reveal d2" data-video="ktfwr3nOFeU" data-thumb="oardefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play testimonial video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">ROI CONSULTING</span> Client testimonial, on camera</figcaption>
+          </figure>
+          <figure class="vid vid--tall reveal d3" data-video="IIjhViAlMTA" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play testimonial video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">AI SERVICES</span> Client testimonial, on camera</figcaption>
+          </figure>
+        </div>
+        <div class="vids__row vids__row--wide">
+          <figure class="vid vid--wide reveal" data-video="9OCD3Udnfs8" data-thumb="hqdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play testimonial video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">CLIENT VOICE</span> Working with RapidXAI</figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d2" data-video="mtmHkGaE0r0" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play testimonial video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">CLIENT VOICE</span> Working with RapidXAI</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4a. BENEFIT — verticals ============ -->
+    <section class="verticals section" id="verticals">
+      <div class="container">
+        <p class="sys-label reveal">HOW WE HELP</p>
+        <h2 class="section__title reveal">Four systems. <em>One bar: 5×.</em></h2>
+
+        <article class="vert reveal" data-tilt data-spot id="v-realestate">
+          <div class="vert__head">
+            <span class="vert__index">V.01</span>
+            <h3>AI Real Estate</h3>
+          </div>
+          <div class="vert__body">
+            <p>Voice agents built for brokerages and developers: qualify inbound buyers in seconds, revive cold databases, chase channel partners and book site visits around the clock. Every conversation logged straight into your CRM.</p>
+            <ul class="vert__points">
+              <li>Inbound lead response in under 60 seconds, 24/7</li>
+              <li>Cold-database revival campaigns at scale</li>
+              <li>Site-visit booking + reminder + no-show rescue</li>
+            </ul>
+          </div>
+          <div class="vert__stat"><b>₹80 Cr</b><span>pipeline influenced for one UK brokerage</span></div>
+        </article>
+
+        <article class="vert reveal" data-tilt data-spot id="v-whatsapp">
+          <div class="vert__head">
+            <span class="vert__index">V.02</span>
+            <h3>WhatsApp Automation</h3>
+          </div>
+          <div class="vert__body">
+            <p>Your highest-open-rate channel, fully automated: capture leads from ads, qualify with AI conversation, nurture with sequenced follow-ups, book meetings and collect payments — without a human touching the thread.</p>
+            <ul class="vert__points">
+              <li>Ad-click to qualified lead, inside WhatsApp</li>
+              <li>AI conversations that sound like your best closer</li>
+              <li>Bookings, reminders and payment links in-thread</li>
+            </ul>
+          </div>
+          <div class="vert__stat"><b>98%</b><span>open rates vs 20% on email</span></div>
+        </article>
+
+        <article class="vert reveal" data-tilt data-spot id="v-voice">
+          <div class="vert__head">
+            <span class="vert__index">V.03</span>
+            <h3>AI Voice Agents</h3>
+          </div>
+          <div class="vert__body">
+            <p>Inbound and outbound voice agents in English, Hindi and regional languages — qualification, booking, follow-up, support. Built on our own hardened stack at a fraction of VAPI/Retell pricing.</p>
+            <ul class="vert__points">
+              <li>₹3–6/min all-in vs ₹25+ industry pricing</li>
+              <li>Human-handoff, retries and compliance built in</li>
+              <li>Hardened across hundreds of thousands of live calls</li>
+            </ul>
+          </div>
+          <div class="vert__stat"><b>1000s</b><span>of calls handled per week, per client</span></div>
+        </article>
+
+        <article class="vert reveal" data-tilt data-spot id="v-revenue">
+          <div class="vert__head">
+            <span class="vert__index">V.04</span>
+            <h3>Revenue Automation</h3>
+          </div>
+          <div class="vert__body">
+            <p>The operational layer between lead and cash, automated end to end: enrichment, outreach, CRM hygiene, proposals, invoicing, reporting. The boring work that eats your team's week — running itself.</p>
+            <ul class="vert__points">
+              <li>Lead capture → enrichment → outreach pipelines</li>
+              <li>CRM, proposal and invoice automation</li>
+              <li>Weekly reporting on hours and revenue recovered</li>
+            </ul>
+          </div>
+          <div class="vert__stat"><b>60+ hrs</b><span>recovered per month, average client</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 4a2. AGENTS / USE CASES ============ -->
+    <section class="agents section" id="agents">
+      <div class="container">
+        <p class="sys-label reveal">DEPLOYED PLAYBOOKS</p>
+        <h2 class="section__title reveal">Voice agents for <em>real phone operations.</em></h2>
+        <p class="agents__sub reveal d2">Browse the production playbooks we deploy, by industry. Click any card to see the full breakdown: what it handles, how a call actually runs, what it plugs into, and the numbers it moves.</p>
+        <div class="agents__filters reveal d2" id="agentFilters" role="tablist" aria-label="Filter use cases by industry">
+          <button class="afilter is-active" data-filter="all">All</button>
+          <button class="afilter" data-filter="realestate">Real Estate</button>
+          <button class="afilter" data-filter="ecommerce">E-Commerce</button>
+          <button class="afilter" data-filter="healthcare">Healthcare</button>
+          <button class="afilter" data-filter="homeservices">Home Services</button>
+          <button class="afilter" data-filter="recruitment">Recruitment</button>
+          <button class="afilter" data-filter="hospitality">Hospitality</button>
+          <button class="afilter" data-filter="finance">Finance</button>
+        </div>
+        <div class="agents__grid" id="agentsGrid">
+
+          <article class="acard reveal" data-tilt data-spot data-industry="realestate" data-agent="buyer-qual" data-href="use-cases/buyer-qualification-agent.html">
+            <div class="acard__img"><img src="assets/usecases/buyer-qualification-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">REAL ESTATE</span>
+            <h3 class="acard__title">Buyer Qualification Agent</h3>
+            <p class="acard__desc">Answers every listing inquiry in under 60 seconds, qualifies budget, timeline and intent, and books site visits straight onto your calendar. The first agency to answer usually wins the client.</p>
+            <div class="acard__chips"><span>Inbound</span><span>Qualification</span><span>Booking</span></div>
+            <a class="acard__open" href="use-cases/buyer-qualification-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d2" data-tilt data-spot data-industry="realestate" data-agent="cold-revival" data-href="use-cases/cold-database-revival-agent.html">
+            <div class="acard__img"><img src="assets/usecases/cold-database-revival-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">REAL ESTATE</span>
+            <h3 class="acard__title">Cold Database Revival Agent</h3>
+            <p class="acard__desc">Dials the thousands of old leads sitting dead in your CRM, requalifies them in natural conversation, and hands the warm ones back to your closers with full context.</p>
+            <div class="acard__chips"><span>Outbound</span><span>Revival</span><span>CRM Sync</span></div>
+            <a class="acard__open" href="use-cases/cold-database-revival-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d3" data-tilt data-spot data-industry="ecommerce" data-agent="cod-confirm" data-href="use-cases/cod-confirmation-agent.html">
+            <div class="acard__img"><img src="assets/usecases/cod-confirmation-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">E-COMMERCE</span>
+            <h3 class="acard__title">COD Confirmation Agent</h3>
+            <p class="acard__desc">Calls every cash-on-delivery order before dispatch, verifies intent and address, and kills fake or abandoned shipments before they cost you courier fees and inventory lockup.</p>
+            <div class="acard__chips"><span>Outbound</span><span>RTO Reduction</span><span>Logistics</span></div>
+            <a class="acard__open" href="use-cases/cod-confirmation-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal" data-tilt data-spot data-industry="ecommerce" data-agent="cart-rescue" data-href="use-cases/cart-abandonment-agent.html">
+            <div class="acard__img"><img src="assets/usecases/cart-abandonment-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">E-COMMERCE</span>
+            <h3 class="acard__title">Cart Abandonment Agent</h3>
+            <p class="acard__desc">Calls shoppers minutes after checkout drop-off, answers the final objection live, and walks them back to payment with a link in WhatsApp before the intent fades.</p>
+            <div class="acard__chips"><span>Outbound</span><span>Recovery</span><span>WhatsApp</span></div>
+            <a class="acard__open" href="use-cases/cart-abandonment-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d2" data-tilt data-spot data-industry="healthcare" data-agent="front-desk" data-href="use-cases/clinic-front-desk-agent.html">
+            <div class="acard__img"><img src="assets/usecases/clinic-front-desk-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">HEALTHCARE</span>
+            <h3 class="acard__title">Clinic Front Desk Agent</h3>
+            <p class="acard__desc">Picks up every call a dental or medical front desk misses: books and reschedules appointments against real provider availability, handles refill and insurance FAQs, routes urgent cases to staff.</p>
+            <div class="acard__chips"><span>Inbound</span><span>Scheduling</span><span>Intake</span></div>
+            <a class="acard__open" href="use-cases/clinic-front-desk-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d3" data-tilt data-spot data-industry="homeservices" data-agent="after-hours" data-href="use-cases/after-hours-booking-dispatch-agent.html">
+            <div class="acard__img"><img src="assets/usecases/after-hours-booking-dispatch-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">HOME SERVICES</span>
+            <h3 class="acard__title">After-Hours Booking + Dispatch Agent</h3>
+            <p class="acard__desc">HVAC, plumbing, electrical: captures the 2am emergency call your competitors miss, books the job, confirms dispatch windows and rescues no-shows. Every missed call is a job handed to someone else.</p>
+            <div class="acard__chips"><span>Inbound</span><span>24/7</span><span>Dispatch</span></div>
+            <a class="acard__open" href="use-cases/after-hours-booking-dispatch-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal" data-tilt data-spot data-industry="recruitment" data-agent="screening" data-href="use-cases/candidate-screening-agent.html">
+            <div class="acard__img"><img src="assets/usecases/candidate-screening-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">RECRUITMENT</span>
+            <h3 class="acard__title">Candidate Screening Agent</h3>
+            <p class="acard__desc">Runs first-round screening calls at any volume, captures structured answers on experience, notice period and expectations, and routes strong candidates into the next hiring step automatically.</p>
+            <div class="acard__chips"><span>Outbound</span><span>Screening</span><span>ATS Sync</span></div>
+            <a class="acard__open" href="use-cases/candidate-screening-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d2" data-tilt data-spot data-industry="hospitality" data-agent="reservations" data-href="use-cases/reservations-agent.html">
+            <div class="acard__img"><img src="assets/usecases/reservations-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">HOSPITALITY</span>
+            <h3 class="acard__title">Reservations Agent</h3>
+            <p class="acard__desc">Restaurants and hotels lose revenue every time a call rings out during peak hours. This agent answers instantly, books tables and rooms, manages waitlists and sends confirmations.</p>
+            <div class="acard__chips"><span>Inbound</span><span>Bookings</span><span>Waitlist</span></div>
+            <a class="acard__open" href="use-cases/reservations-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="acard reveal d3" data-tilt data-spot data-industry="finance" data-agent="collections" data-href="use-cases/payment-follow-up-agent.html">
+            <div class="acard__img"><img src="assets/usecases/payment-follow-up-agent.png" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>
+            <span class="acard__tag">FINANCE</span>
+            <h3 class="acard__title">Payment Follow-Up Agent</h3>
+            <p class="acard__desc">Politely and persistently chases overdue invoices, renewals and failed payments, takes commitments on the call and drops a payment link in WhatsApp while the customer is still on the line.</p>
+            <div class="acard__chips"><span>Outbound</span><span>Receivables</span><span>Payment Links</span></div>
+            <a class="acard__open" href="use-cases/payment-follow-up-agent.html">Read the full playbook <span class="btn__arrow">→</span></a>
+          </article>
+
+        </div>
+        <div class="agents__foot reveal">
+          <span>Don't see your operation? We build custom playbooks weekly.</span>
+          <a href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Scope yours on a call →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4b. BENEFIT — process + receipts ============ -->
+    <section class="process section" id="process">
+      <div class="container">
+        <p class="sys-label reveal">HOW IT RUNS</p>
+        <h2 class="section__title reveal">Fourteen days from audit to <em>deployed.</em></h2>
+        <ol class="timeline">
+          <li class="tstep reveal"><span class="tstep__node">01</span><div class="tstep__card" data-tilt data-spot><span class="tstep__days">DAY 0–2</span><h3>Audit</h3><p>We map your operation and find where money leaks: missed calls, slow follow-ups, manual busywork.</p></div></li>
+          <li class="tstep reveal d2"><span class="tstep__node">02</span><div class="tstep__card" data-tilt data-spot><span class="tstep__days">DAY 2–4</span><h3>Model</h3><p>The ROI math, agreed in writing. If it doesn't clear 5×, we tell you and walk away.</p></div></li>
+          <li class="tstep reveal d3"><span class="tstep__node">03</span><div class="tstep__card" data-tilt data-spot><span class="tstep__days">DAY 4–14</span><h3>Deploy</h3><p>We build on our hardened stack and ship into your live pipeline — not a sandbox.</p></div></li>
+          <li class="tstep reveal d4"><span class="tstep__node">04</span><div class="tstep__card" data-tilt data-spot><span class="tstep__days">ONGOING</span><h3>Compound</h3><p>Weekly reporting on revenue and hours. The system improves with every conversation it has.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="proof section" id="proof">
+      <div class="container">
+        <p class="sys-label reveal">RECEIPTS</p>
+        <h2 class="section__title reveal">The proof is in the <em>pipeline.</em></h2>
+        <div class="case reveal">
+          <div class="case__meta"><span class="case__num">CASE / 01</span><span class="case__sector">REAL ESTATE — UK</span></div>
+          <div class="case__body">
+            <h3>UK Realty</h3>
+            <p>AI voice agents qualifying inbound property leads and chasing cold ones around the clock — feeding a sales pipeline the human team physically could not have dialed.</p>
+          </div>
+          <div class="case__stats">
+            <div><b>₹80 Cr</b><span>pipeline influenced</span></div>
+            <div><b>24/7</b><span>lead response</span></div>
+          </div>
+        </div>
+        <div class="case reveal d2">
+          <div class="case__meta"><span class="case__num">CASE / 02</span><span class="case__sector">REAL ESTATE — INDIA</span></div>
+          <div class="case__body">
+            <h3>Investors Propmart</h3>
+            <p>Channel-partner calling automated end to end — thousands of broker conversations handled by voice agents, every outcome logged straight into the CRM.</p>
+          </div>
+          <div class="case__stats">
+            <div><b>1000s</b><span>of calls / week</span></div>
+            <div><b>0</b><span>missed follow-ups</span></div>
+          </div>
+        </div>
+        <div class="case reveal d3">
+          <div class="case__meta"><span class="case__num">CASE / 03</span><span class="case__sector">HOME SERVICES — US</span></div>
+          <div class="case__body">
+            <h3>Big Easy AC Services</h3>
+            <p>Replaced an offshore phone team with AI agents handling booking, dispatch confirmations and after-hours calls — at a fraction of the payroll, with zero turnover.</p>
+          </div>
+          <div class="case__stats">
+            <div><b>~70%</b><span>cost of ops cut</span></div>
+            <div><b>5×+</b><span>ROI in months</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. SECOND TESTIMONIALS — text ============ -->
+    <section class="voices section" id="voices">
+      <div class="container">
+        <p class="sys-label reveal">FROM THE FLOOR</p>
+        <h2 class="section__title reveal">And the ones we <em>wrote down.</em></h2>
+        <div class="voices__grid">
+          <blockquote class="voice reveal" data-tilt data-spot><p>"The agent booked more site visits in its first month than our two telecallers did in the quarter before it."</p><footer>— Director, real-estate brokerage</footer></blockquote>
+          <blockquote class="voice reveal d2" data-tilt data-spot><p>"I expected a chatbot. What we got was an employee that never sleeps and never forgets a follow-up."</p><footer>— Owner, home-services company</footer></blockquote>
+          <blockquote class="voice reveal d3" data-tilt data-spot><p>"The ROI model he showed us before the build is the ROI we got. That basically never happens with vendors."</p><footer>— Operations head, lending firm</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5b. PRICING ============ -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <p class="sys-label reveal">PRICING</p>
+        <h2 class="section__title reveal">Only pay for <em>what works.</em></h2>
+        <p class="pricing__sub reveal d2">Simple, transparent pricing in USD. Every plan ships with the ROI model in writing before we build. If the math doesn't clear 5×, we decline the project.</p>
+
+        <div class="pricing__grid">
+          <article class="pcard reveal" data-tilt data-spot>
+            <div class="pcard__head">
+              <span class="pcard__icon">◍</span>
+              <div><h3>Pilot Deployment</h3><p>One agent, live in 14 days</p></div>
+            </div>
+            <p class="pcard__for">PERFECT FOR A FIRST DEPLOYMENT:</p>
+            <ul class="pcard__list">
+              <li>From <b>$500/month</b>, no setup fee</li>
+              <li>3,000+ call minutes included</li>
+              <li>1 production voice agent, inbound or outbound</li>
+              <li>Dedicated phone number included</li>
+              <li>Extra minutes at $0.08/min</li>
+            </ul>
+            <a class="btn btn--ghost pcard__cta magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Start a pilot</a>
+          </article>
+
+          <article class="pcard pcard--featured reveal d2" data-tilt data-spot>
+            <span class="pcard__badge">MOST DEPLOYED</span>
+            <div class="pcard__head">
+              <span class="pcard__icon">◈</span>
+              <div><h3>Scale Plan</h3><p>Volume-based per-minute pricing</p></div>
+            </div>
+            <p class="pcard__for">FOR OPERATIONS RUNNING REAL CALL VOLUME:</p>
+            <ul class="pcard__list">
+              <li>Effective rates from <b>$0.05/min</b> all-in</li>
+              <li>Multiple agents across campaigns</li>
+              <li>Up to 100 concurrent calls</li>
+              <li>CRM, WhatsApp and calendar integrations</li>
+              <li>Weekly revenue + hours reporting</li>
+            </ul>
+            <a class="btn btn--solid pcard__cta magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Run your numbers <span class="btn__arrow">→</span></a>
+          </article>
+
+          <article class="pcard reveal d3" data-tilt data-spot>
+            <div class="pcard__head">
+              <span class="pcard__icon">▣</span>
+              <div><h3>Enterprise</h3><p>Custom scalable plans</p></div>
+            </div>
+            <p class="pcard__for">FOR LARGE ORGANISATIONS AND PARTNERS:</p>
+            <ul class="pcard__list">
+              <li>Best-in-class pricing at committed volumes</li>
+              <li>Custom integrations and deployment</li>
+              <li>White-label and sub-account access</li>
+              <li>Priority support, dedicated manager</li>
+              <li>Multi-language: English, Hindi + regional</li>
+            </ul>
+            <a class="btn btn--ghost pcard__cta magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Talk to the founder</a>
+          </article>
+        </div>
+
+        <div class="pcalc reveal" data-tilt>
+          <div class="pcalc__head">
+            <h3>Volume-Based Pricing</h3>
+            <p>Drag to your monthly call volume and see the effective rate. Compared against typical VAPI/Retell style all-in pricing of ~$0.30/min.</p>
+          </div>
+          <div class="pcalc__display">
+            <p class="pcalc__rate"><b id="pcalcRate">$0.07</b><span> per minute, all-in</span></p>
+            <p class="pcalc__save" id="pcalcSave">You save ~77% vs typical platform pricing, about $2,300/month</p>
+          </div>
+          <div class="pcalc__stats">
+            <div><span>MINUTES / MO</span><b id="pcalcMins">10,000</b></div>
+            <div><span>YOUR COST</span><b id="pcalcCost">$700</b></div>
+            <div><span>PLATFORM COST</span><b id="pcalcThem">$3,000</b></div>
+            <div><span>YOU KEEP</span><b id="pcalcKeep">$2,300</b></div>
+          </div>
+          <input type="range" id="pcalcSlider" min="1000" max="100000" step="1000" value="10000" aria-label="Monthly call minutes" />
+          <div class="pcalc__scale"><span>1K</span><span>25K</span><span>50K</span><span>75K</span><span>100K min</span></div>
+        </div>
+        <p class="pricing__foot reveal">Website builds from $1,000 one-time. WhatsApp + revenue automation scoped per build, always with the ROI math attached.</p>
+      </div>
+    </section>
+
+    <!-- ============ 6. CLOSING PHOTO + CTA ============ -->
+    <section class="closing section" id="founder">
+      <div class="container">
+        <div class="closing__panel reveal" data-tilt>
+          <div class="closing__copy">
+            <p class="sys-label sys-label--invert">YOUR MOVE</p>
+            <h2 class="closing__title">Be the <em>100%</em>,<br />not the 98%.</h2>
+            <p class="closing__sub">One call with the founder. We'll run your numbers live and tell you — honestly — whether AI automation clears 5× for your business. If it doesn't, you'll leave knowing exactly why.</p>
+            <a class="btn btn--solid btn--xl magnetic" href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Book the ROI Consult <span class="btn__arrow">→</span></a>
+            <p class="closing__micro">30 minutes · no deck, no fluff · shreyas@rapid-xai.com</p>
+          </div>
+          <div class="closing__media">
+            <div class="closing__frame">
+              <img src="assets/shreyas-founder.jpg" alt="Shreyas Raj, Founder & CEO of RapidXAI" />
+              <div class="founder__badge"><span class="dotlive"></span> BUILDS IN PUBLIC</div>
+            </div>
+            <div class="closing__id">
+              <b>Shreyas Raj</b>
+              <span>Founder &amp; CEO, RapidXAI</span>
+              <div class="closing__social">
+                <a href="https://www.youtube.com/@aiwithshreyasraj" target="_blank" rel="noopener">YouTube · 31k ↗</a>
+                <a href="https://www.instagram.com/ai.w.raj/" target="_blank" rel="noopener">Instagram · 69k ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. LEARN ============ -->
+    <section class="learn section" id="learn">
+      <div class="container">
+        <p class="sys-label reveal">LEARN</p>
+        <h2 class="section__title reveal">We build this stuff <em>in public.</em></h2>
+        <p class="learn__sub reveal d2">Everything we deploy for clients, we teach on YouTube first: voice agents, premium AI websites, full outbound systems. Watch how the systems are actually built, then hire the team that builds them.</p>
+
+        <div class="learn__grid">
+          <figure class="vid vid--wide vid--feature reveal" data-video="SVIqQDZwres" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> Build Ecommerce Sites That SELL in 15 Min <span class="vid__views">57K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d2" data-video="tkjhB3ERUA0" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> Premium Shopify Store in 20 Minutes Using AI <span class="vid__views">25K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d3" data-video="WD1ldbZkGHM" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> Cloning an Award-Winning Website With AI <span class="vid__views">23K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal" data-video="XIL_XqQAu0s" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">VOICE</span> AI Voice Agent for a Fraction of VAPI Pricing <span class="vid__views">23K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d2" data-video="YN5Hphq22xE" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> $10,000 Premium Website With Claude Design <span class="vid__views">23K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d3" data-video="w8kkTvdxRu8" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">VOICE</span> I Reverse-Engineered Vapi (10× Cheaper) <span class="vid__views">12K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal" data-video="niNpiBiqXDE" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">SYSTEMS</span> Cold Calling AI Army: Full Outbound System <span class="vid__views">11K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d2" data-video="AMKI7YZWtWM" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> Luxury $20,000 AI Website in 30 Minutes <span class="vid__views">12K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal d3" data-video="WIOZRcnAbeI" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">WEBSITES</span> $10,000 AI Dental Websites in 8 Minutes <span class="vid__views">6K views</span></figcaption>
+          </figure>
+          <figure class="vid vid--wide reveal" data-video="gskReY3hTBI" data-thumb="maxresdefault">
+            <div class="vid__frame"><button class="vid__play" aria-label="Play video"><span>▶</span></button></div>
+            <figcaption><span class="vid__tag">SYSTEMS</span> Claude Code Running FREE and Offline <span class="vid__views">22K views</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="learn__ctas reveal">
+          <a class="btn btn--solid magnetic" href="learn.html">Browse all 129 builds <span class="btn__arrow">→</span></a>
+          <a class="btn btn--ghost magnetic" href="https://www.youtube.com/@aiwithshreyasraj?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+          <a class="btn btn--ghost magnetic" href="https://educatexai.com" target="_blank" rel="noopener">Course + community: EducateX AI</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="container faq__wrap">
+        <p class="sys-label reveal">STRAIGHT ANSWERS</p>
+        <div class="faq__list reveal d2">
+          <details class="faq__item">
+            <summary>How can you claim 100% of clients see 5× ROI?</summary>
+            <p>Because we model the ROI before we accept the project, and we decline projects that don't clear the bar. Selection plus execution. The claim holds because the filter is ruthless.</p>
+          </details>
+          <details class="faq__item">
+            <summary>What does an engagement cost?</summary>
+            <p>Consulting sessions start light; full system deployments are scoped per build. Every quote ships with the ROI math attached, so the cost is always framed against the return.</p>
+          </details>
+          <details class="faq__item">
+            <summary>How fast do we go live?</summary>
+            <p>Most voice-agent deployments are live inside 14 days of kickoff. Complex multi-system automations run 3–6 weeks.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you work outside India?</summary>
+            <p>Yes — we run deployments across India, the UK, the US and the Gulf. Voice agents speak the language your customers do.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Who actually builds the systems?</summary>
+            <p>RapidXAI's in-house team, led by the founder. Nothing is white-labeled or outsourced. The stack is ours, hardened across hundreds of thousands of live calls.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="assets/rapidxai-logo-white.png" alt="RapidXAI" class="footer__logo" />
+        <p>AI automation that pays for itself.<br />Intelligence that stays out of your way.</p>
+      </div>
+      <div class="footer__join">
+        <h4>Get the ROI playbooks &amp; build breakdowns</h4>
+        <form class="footer__form" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="your@email.com" required aria-label="Email address" />
+          <button type="submit" class="footer__joinbtn">Join</button>
+        </form>
+        <span class="footer__fine">No spam. Real numbers from real deployments.</span>
+      </div>
+    </div>
+    <div class="container footer__mid">
+      <div class="footer__bignums">
+        <div><b>120,000</b><span>AI calls handled monthly</span></div>
+        <div><b>5×</b><span>minimum client ROI</span></div>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Verticals</h4>
+          <a href="#v-realestate">AI Real Estate</a>
+          <a href="#v-whatsapp">WhatsApp Automation</a>
+          <a href="#v-voice">AI Voice Agents</a>
+          <a href="#v-revenue">Revenue Automation</a>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <a href="#agents">Use Cases</a><a href="#roi">The 98%</a><a href="#testimonials">Results</a><a href="#pricing">Pricing</a><a href="#learn">Learn</a><a href="#process">Process</a><a href="#founder">Founder</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="https://www.youtube.com/@aiwithshreyasraj" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/ai.w.raj/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:shreyas@rapid-xai.com">Email</a>
+          <a href="https://calendly.com/shreyasrajsony11/30min" target="_blank" rel="noopener">Calendly</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <span>© 2026 RapidXAI. All rights reserved.</span>
+      <span class="footer__pulse"><span class="dotlive"></span> SYSTEMS OPERATIONAL</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/premium.js" defer></script>
+  <script src="js/sections.js" defer></script>
+</body>
+</html>
